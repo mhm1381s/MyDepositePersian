@@ -1,0 +1,17 @@
+{
+    "dependencies": {
+        "parham/lib/packs/data-context": "last",
+        "parham/lib/components/common/ConfigProvider": "last",
+        "parsa/lib/components/common/LoadingOval": "last",
+        "parham/lib/packs/translate": "last",
+        "parham/lib/components/report/ChartJs": "last",
+        "develop/components/Popup": "last",
+        "raya-bootcamp/second-editor/Foundation": "last",
+        "raya-bootcamp/second-editor/AISuite": "last",
+        "raya-bootcamp/second-editor/Branches": "last",
+        "raya-bootcamp/second-editor/Editor": "last",
+        "raya-bootcamp/second-editor/Explorer": "last"
+        
+
+    }
+}
